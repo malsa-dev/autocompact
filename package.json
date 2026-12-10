@@ -1,0 +1,49 @@
+{
+  "name": "@malsa-dev/autocompact",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI & coding-agent skill to inspect, configure, and restore auto-compact context token thresholds across Claude Code and Codex.",
+  "type": "module",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "author": "Malsa Dev <contact@malsastudio.kro.kr>",
+  "homepage": "https://github.com/malsa-dev/autocompact#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/malsa-dev/autocompact.git"
+  },
+  "bugs": {
+    "url": "https://github.com/malsa-dev/autocompact/issues"
+  },
+  "keywords": [
+    "autocompact",
+    "claude-code",
+    "codex",
+    "context-window",
+    "compaction",
+    "coding-agent",
+    "skill",
+    "cli"
+  ],
+  "bin": {
+    "autocompact": "./bin/autocompact.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "skills/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/autocompact.test.mjs test/cli.test.mjs"
+  }
+}
